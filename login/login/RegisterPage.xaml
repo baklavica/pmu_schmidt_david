@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="login.RegisterPage"
+             Title="RegisterPage"
+             NavigationPage.HasBackButton="False"
+             NavigationPage.HasNavigationBar="False">
+
+    <AbsoluteLayout BackgroundColor="White">
+        <Image Source="background2.png"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.5, 0.5, 1.5, 1">
+        </Image>
+        <Border Stroke="#0099ff"
+                AbsoluteLayout.LayoutFlags="All"
+                AbsoluteLayout.LayoutBounds="0.5, 0.07, 0.2, 0.1"
+                StrokeShape="RoundRectangle 10"
+                StrokeThickness="5"
+                BackgroundColor="#ecffff">
+        </Border>
+        <Image Source="lock.png"
+               Aspect="AspectFit"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.5, 0.07, 0.15, 0.1">
+        </Image>
+
+        <Label Text="Create an Account"
+               TextColor="White"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.5, 0.2, 0.9, 0.1"
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"
+               FontSize="38">
+        </Label>
+        <BoxView BackgroundColor="#ecffff"
+                 AbsoluteLayout.LayoutFlags="All"
+                 AbsoluteLayout.LayoutBounds="0.5 ,0.7, 0.85, 0.5"
+                 CornerRadius="20"
+                 IsVisible="True"
+                 Opacity="0.9">
+        </BoxView>
+        <Label Text="Username"
+               TextColor="Black"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.1, 0.4, 0.3, 0.1"
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"
+               FontSize="18">
+        </Label>
+        <!--unos emaila-->
+        <Border Stroke="#6ca0dc"
+                StrokeThickness="3"
+                AbsoluteLayout.LayoutFlags="All"
+                AbsoluteLayout.LayoutBounds="0.5, 0.48, 0.7, 0.08"
+                StrokeShape="RoundRectangle 10"
+                BackgroundColor="White">
+            <Entry x:Name="newusername"
+                   Placeholder="Enter your Username"
+                   Margin="5"
+                   TextColor="Black">
+            </Entry>
+        </Border>
+        <Label Text="Password"
+               TextColor="Black"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.1, 0.57, 0.3, 0.1"
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"
+               FontSize="18">
+        </Label>
+        <!--unos passworda-->
+        <Border Stroke="#6ca0dc"
+                StrokeThickness="3"
+                AbsoluteLayout.LayoutFlags="All"
+                AbsoluteLayout.LayoutBounds="0.5, 0.65, 0.7, 0.08"
+                StrokeShape="RoundRectangle 10"
+                BackgroundColor="White">
+            <Entry x:Name="newpassword"
+                   Placeholder="Enter your Password"
+                   Margin="5"
+                   TextColor="Black"
+                   IsPassword="True">
+            </Entry>
+        </Border>
+        <!--provjera jeli lozinka ista-->
+        <Border Stroke="#6ca0dc"
+                StrokeThickness="3"
+                AbsoluteLayout.LayoutFlags="All"
+                AbsoluteLayout.LayoutBounds="0.5, 0.78, 0.7, 0.08"
+                StrokeShape="RoundRectangle 10"
+                BackgroundColor="White">
+            <Entry x:Name="newpasswordcheck"
+                   Placeholder="Confirm password"
+                   Margin="5"
+                   TextColor="Black"
+                   IsPassword="True">
+            </Entry>
+        </Border>
+        <Button x:Name="signupbutton"
+                Text="SignUp"
+                BackgroundColor="#0099ff"
+                TextColor="White"
+                FontAttributes="Bold"
+                AbsoluteLayout.LayoutFlags="All"
+                AbsoluteLayout.LayoutBounds="0.5, 0.88, 0.25, 0.08"
+                Clicked="signupbutton_Clicked">
+        </Button>
+        <Label  x:Name="loginpage"
+                Text="Already have an account? Log In"
+                TextColor="#2c57ad"
+                BackgroundColor="Transparent"
+                FontSize="12"
+                FontAttributes="Bold"
+                AbsoluteLayout.LayoutFlags="All"
+                AbsoluteLayout.LayoutBounds="0.5, 0.95, 0.6, 0.06"
+                HorizontalOptions="Center"
+                VerticalTextAlignment="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        
+
+    </AbsoluteLayout>
+
+</ContentPage>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="login.ActualMainPage"
+             Title="ActualMainPage"
+             NavigationPage.HasBackButton="False"
+             NavigationPage.HasNavigationBar="False">
+
+    <AbsoluteLayout BackgroundColor="White">
+        <Image Source="background2.png"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.5, 0.5, 1.5, 1">
+        </Image>
+        <Border AbsoluteLayout.LayoutFlags="All"
+                AbsoluteLayout.LayoutBounds="0.5, 0.2, 0.4, 0.1"
+                Stroke="White"
+                StrokeThickness="3"
+                StrokeShape="RoundRectangle 10"
+                BackgroundColor="#0099ff">
+        </Border>
+        <Label Text="Hello"
+               TextColor="White"
+               FontSize="38"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.5, 0.2, 0.4, 0.1"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"
+               FontAttributes="Bold"
+               BackgroundColor="Transparent">
+        </Label>
+        <BoxView BackgroundColor="#ecffff"
+                 AbsoluteLayout.LayoutFlags="All"
+                 AbsoluteLayout.LayoutBounds="0.5, 0.7, 0.8, 0.6"
+                 IsVisible="True"
+                 Opacity="0.9"
+                 CornerRadius="20">
+        </BoxView>
+        <Label Text="Username:"
+               TextColor="Black"
+               FontAttributes="Bold"
+               FontSize="16"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.15, 0.4, 0.3, 0.05"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center">
+        </Label>
+        <Label x:Name="showusername"
+               TextColor="Black"
+               FontAttributes="Bold"
+               FontSize="16"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.8, 0.4, 0.55, 0.05"
+               VerticalTextAlignment="Center">
+        </Label>
+        <Label Text="Password:"
+               TextColor="Black"
+               FontAttributes="Bold"
+               FontSize="16"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.15, 0.6, 0.3, 0.05"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center">
+        </Label>
+        <Label x:Name="showpassword"
+               TextColor="Black"
+               FontAttributes="Bold"
+               FontSize="16"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.8, 0.6, 0.55, 0.05"
+               VerticalTextAlignment="Center">
+        </Label>
+        <Label Text="Go back?"
+               x:Name="gotorootpage"
+               TextColor="Black"
+               FontAttributes="Bold"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0.5, 0.9, 0.3, 0.1"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+    </AbsoluteLayout>
+    
+</ContentPage>

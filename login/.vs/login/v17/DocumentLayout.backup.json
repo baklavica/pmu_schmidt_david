@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\skul\\3.E\\PMU\\login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|c:\\skul\\3.e\\pmu\\login\\login\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|solutionrelative:login\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|c:\\skul\\3.e\\pmu\\login\\login\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|solutionrelative:login\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|c:\\skul\\3.e\\pmu\\login\\login\\usercredentialspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|solutionrelative:login\\usercredentialspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|c:\\skul\\3.e\\pmu\\login\\login\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|solutionrelative:login\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|c:\\skul\\3.e\\pmu\\login\\login\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|solutionrelative:login\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|c:\\skul\\3.e\\pmu\\login\\login\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|solutionrelative:login\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|c:\\skul\\3.e\\pmu\\login\\login\\actualmainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|solutionrelative:login\\actualmainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|c:\\skul\\3.e\\pmu\\login\\login\\actualmainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7404F38B-CB67-4BEE-8E01-4201960F65FE}|login\\login.csproj|solutionrelative:login\\actualmainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 287,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ActualMainPage.xaml",
+              "DocumentMoniker": "C:\\skul\\3.E\\PMU\\login\\login\\ActualMainPage.xaml",
+              "RelativeDocumentMoniker": "login\\ActualMainPage.xaml",
+              "ToolTip": "C:\\skul\\3.E\\PMU\\login\\login\\ActualMainPage.xaml",
+              "RelativeToolTip": "login\\ActualMainPage.xaml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwDEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-16T12:12:01.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ActualMainPage.xaml.cs",
+              "DocumentMoniker": "C:\\skul\\3.E\\PMU\\login\\login\\ActualMainPage.xaml.cs",
+              "RelativeDocumentMoniker": "login\\ActualMainPage.xaml.cs",
+              "ToolTip": "C:\\skul\\3.E\\PMU\\login\\login\\ActualMainPage.xaml.cs",
+              "RelativeToolTip": "login\\ActualMainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T12:12:09.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\skul\\3.E\\PMU\\login\\login\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "login\\MainPage.xaml.cs",
+              "ToolTip": "C:\\skul\\3.E\\PMU\\login\\login\\MainPage.xaml.cs",
+              "RelativeToolTip": "login\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:28:48.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\skul\\3.E\\PMU\\login\\login\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "login\\RegisterPage.xaml",
+              "ToolTip": "C:\\skul\\3.E\\PMU\\login\\login\\RegisterPage.xaml",
+              "RelativeToolTip": "login\\RegisterPage.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T16:54:08.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterPage.xaml.cs",
+              "DocumentMoniker": "C:\\skul\\3.E\\PMU\\login\\login\\RegisterPage.xaml.cs",
+              "RelativeDocumentMoniker": "login\\RegisterPage.xaml.cs",
+              "ToolTip": "C:\\skul\\3.E\\PMU\\login\\login\\RegisterPage.xaml.cs",
+              "RelativeToolTip": "login\\RegisterPage.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:45:54.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserCredentialsPage.cs",
+              "DocumentMoniker": "C:\\skul\\3.E\\PMU\\login\\login\\UserCredentialsPage.cs",
+              "RelativeDocumentMoniker": "login\\UserCredentialsPage.cs",
+              "ToolTip": "C:\\skul\\3.E\\PMU\\login\\login\\UserCredentialsPage.cs",
+              "RelativeToolTip": "login\\UserCredentialsPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T12:59:10.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\skul\\3.E\\PMU\\login\\login\\MainPage.xaml",
+              "RelativeDocumentMoniker": "login\\MainPage.xaml",
+              "ToolTip": "C:\\skul\\3.E\\PMU\\login\\login\\MainPage.xaml",
+              "RelativeToolTip": "login\\MainPage.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T15:28:50.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\skul\\3.E\\PMU\\login\\login\\App.xaml.cs",
+              "RelativeDocumentMoniker": "login\\App.xaml.cs",
+              "ToolTip": "C:\\skul\\3.E\\PMU\\login\\login\\App.xaml.cs",
+              "RelativeToolTip": "login\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T23:31:49.545Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
