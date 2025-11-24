@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LV9</name>
+    </assembly>
+    <members>
+        <member name="T:LV9.ViewModel_Toolkit">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:LV9.ViewModel_Toolkit.Count">
+            <inheritdoc cref="F:LV9.ViewModel_Toolkit._count"/>
+        </member>
+        <member name="M:LV9.ViewModel_Toolkit.OnCountChanged(System.Int32)">
+            <summary>Executes the logic for when <see cref="P:LV9.ViewModel_Toolkit.Count"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:LV9.ViewModel_Toolkit.Count"/> is changed.</remarks>
+        </member>
+        <member name="F:LV9.ViewModel_Toolkit.incrementCountCommand">
+            <summary>The backing field for <see cref="P:LV9.ViewModel_Toolkit.IncrementCountCommand"/>.</summary>
+        </member>
+        <member name="P:LV9.ViewModel_Toolkit.IncrementCountCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LV9.ViewModel_Toolkit.IncrementCount"/>.</summary>
+        </member>
+        <member name="F:LV9.ViewModel_Toolkit.decrementCountCommand">
+            <summary>The backing field for <see cref="P:LV9.ViewModel_Toolkit.DecrementCountCommand"/>.</summary>
+        </member>
+        <member name="P:LV9.ViewModel_Toolkit.DecrementCountCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:LV9.ViewModel_Toolkit.DecrementCount"/>.</summary>
+        </member>
+        <member name="T:LV9.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Count">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Count" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Count">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Count" generated properties.</summary>
+        </member>
+    </members>
+</doc>

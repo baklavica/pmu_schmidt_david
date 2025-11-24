@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:LV9"
+             x:Class="LV9.MainPage">
+
+    <ContentPage.BindingContext>
+        <local:ViewModel_Toolkit />
+    </ContentPage.BindingContext>
+
+
+
+    <VerticalStackLayout Spacing="25" Padding="30" VerticalOptions="Center">
+
+        <Label Text="{Binding Count}" 
+               FontSize="24" 
+               HorizontalOptions="Center" />
+
+        <Label Text="{Binding ButtonText}" 
+               FontSize="32" 
+               HorizontalOptions="Center" />
+
+        <Button Text="Povecaj!"
+                Command="{Binding IncrementCountCommand}" 
+                HorizontalOptions="Center">  <!--on ovdje zapravo poziva metodu koju smo mi napravili u viewmodel_toolkit.cs-->
+        </Button>
+        <Button Text="Smanji!"
+                HorizontalOptions="Center"
+                Command="{Binding DecrementCountCommand}">
+            
+        </Button>
+    </VerticalStackLayout>
+
+</ContentPage>

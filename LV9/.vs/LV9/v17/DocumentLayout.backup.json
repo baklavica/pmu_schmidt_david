@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DavidSchmidt3.E\\PMU\\LV9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9978C6-1E15-4AA7-A75E-B8401A1982FD}|LV9.csproj|d:\\davidschmidt3.e\\pmu\\lv9\\viewmodel_toolkit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9978C6-1E15-4AA7-A75E-B8401A1982FD}|LV9.csproj|solutionrelative:viewmodel_toolkit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9978C6-1E15-4AA7-A75E-B8401A1982FD}|LV9.csproj|d:\\davidschmidt3.e\\pmu\\lv9\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4D9978C6-1E15-4AA7-A75E-B8401A1982FD}|LV9.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9978C6-1E15-4AA7-A75E-B8401A1982FD}|LV9.csproj|d:\\davidschmidt3.e\\pmu\\lv9\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9978C6-1E15-4AA7-A75E-B8401A1982FD}|LV9.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 287,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewModel_Toolkit.cs",
+              "DocumentMoniker": "D:\\DavidSchmidt3.E\\PMU\\LV9\\ViewModel_Toolkit.cs",
+              "RelativeDocumentMoniker": "ViewModel_Toolkit.cs",
+              "ToolTip": "D:\\DavidSchmidt3.E\\PMU\\LV9\\ViewModel_Toolkit.cs*",
+              "RelativeToolTip": "ViewModel_Toolkit.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:51:06.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\DavidSchmidt3.E\\PMU\\LV9\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "D:\\DavidSchmidt3.E\\PMU\\LV9\\MainPage.xaml*",
+              "RelativeToolTip": "MainPage.xaml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T15:44:50.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\DavidSchmidt3.E\\PMU\\LV9\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "D:\\DavidSchmidt3.E\\PMU\\LV9\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:44:51.534Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
