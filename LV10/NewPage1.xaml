@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LV10.NewPage1"
+             Title="NewPage1"
+             xmlns:vMod="clr-namespace:LV10.RadModela">
+    
+    <ContentPage.BindingContext>
+        <vMod:ProizvodiViewModel/>
+    </ContentPage.BindingContext>
+
+    <CollectionView ItemsSource="{Binding Proizvod}" HeightRequest="120">
+        
+        <CollectionView.ItemsLayout>
+            <LinearItemsLayout Orientation="Horizontal" ItemSpacing="25"/>
+        </CollectionView.ItemsLayout>
+
+        <CollectionView.ItemTemplate>
+            <DataTemplate>
+                <VerticalStackLayout WidthRequest="80" Padding="0">
+                    <Frame CornerRadius="40"
+                           HeightRequest="80"
+                           WidthRequest="80"
+                           Padding="0"
+                           HasShadow="False"
+                           BackgroundColor="Green">
+                        <Image Source="dotnet_bot.png"
+                               Aspect="AspectFit"
+                               Margin="15"/>
+                    </Frame>
+                    <Label Text="{Binding Naziv}"
+                           HorizontalTextAlignment="Center"
+                           FontSize="12" Margin="0, 5, 0, 0"/>
+                </VerticalStackLayout>
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+    </CollectionView>
+</ContentPage>
